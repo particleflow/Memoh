@@ -1,0 +1,19 @@
+packages:
+  - 'packages/*'
+  - 'apps/*'
+
+allowBuilds:
+  electron-winstaller: true
+  esbuild: true
+  protobufjs: false
+  sharp: true
+  vue-demi: true
+
+onlyBuiltDependencies:
+  - electron
+  - electron-winstaller
+  - esbuild
+  - sharp
+
+patchedDependencies:
+  reka-ui@2.10.1: patches/reka-ui@2.10.1.patch
